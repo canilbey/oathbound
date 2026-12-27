@@ -51,7 +51,7 @@ footer{margin-top:48px;border-top:1px solid var(--rule);padding-top:14px;font-si
 - the app version, the iOS version, your language and region settings;
 - whether a subscription or trial is active, and how many days since install;
 - the event’s name and a few fixed properties, such as which screen or which path.</p>
-<p>Events do not contain your name, email, contacts, photos, free text you typed, weights, or movement names. PostHog receives the IP address of each request, but Oathbound’s PostHog project is set to discard it, so IP addresses are not stored with events.</p>
+<p>Events do not contain your name, email, contacts, photos, free text you typed, weights, or movement names. PostHog receives the IP address of each request, but Oathbound’s PostHog project is set to discard it, so IP addresses are not stored with events and no location is derived from them.</p>
 <p><strong>Screen recordings (session replay).</strong> While you use the app, Oathbound also sends PostHog low-frame-rate recordings of its own screens, so that confusing screens can be found and fixed.
 - Text you type and images are masked in these recordings. The About you screen is masked whole.
 - Other text on the screen is not masked. Recordings can show what is on screen, including weights, reps, set counts and movement names from your record.
